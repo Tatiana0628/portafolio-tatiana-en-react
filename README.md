@@ -1,16 +1,35 @@
-# React + Vite
+# Portafolio de Tatiana Moreno en React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portafolio personal de Lizeth Tatiana Moreno Rosero hecho con React y Vite. La información sale de mi hoja de vida.
 
-Currently, two official plugins are available:
+## Vistas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Inicio: banner con foto, biografía, redes sociales y botones para ver proyectos y contacto.
+- Proyectos: labores que he realizado en mis trabajos, con filtro por categoría y nombre, paginación de 10 y panel con el detalle.
+- Stack: tecnologías que conozco, herramientas de inteligencia artificial y línea de tiempo de mi experiencia.
+- Contacto: formulario con validaciones, mensaje de agradecimiento y testimonios.
 
-## React Compiler
+## Partes del proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- data: mis datos, labores, tecnologías y testimonios.
+- services: entrega los datos con una promesa.
+- context: comparte el perfil con toda la app.
+- components: header, footer, redes sociales y tarjetas.
+- pages: las vistas del portafolio.
 
-## Expanding the Oxlint configuration
+## Conceptos usados
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Componentes, props, useState, useEffect, useContext, eventos, arreglos, objetos y promesas.
+
+## Ramas
+
+Cada módulo se hizo en una rama y luego se unió a main: estructura, inicio, proyectos, stack, contacto y documentacion.
+
+## Cómo ejecutarlo
+
+1. Instalar Node.js.
+2. Clonar el repositorio: `git clone https://github.com/Tatiana0628/portafolio-tatiana-en-react.git`
+3. Entrar a la carpeta: `cd portafolio-tatiana-en-react`
+4. Instalar dependencias: `npm install`
+5. Iniciar el proyecto: `npm run dev`
+6. Abrir en el navegador: http://localhost:5173
