@@ -5,7 +5,6 @@ import Inicio from './pages/Inicio'
 import Proyectos from './pages/Proyectos'
 import Stack from './pages/Stack'
 import Contacto from './pages/Contacto'
-import Propuesta from './pages/Propuesta'
 
 function App() {
   return (
@@ -19,7 +18,6 @@ function App() {
           <Route path="/proyectos" element={<Proyectos />} />
           <Route path="/stack" element={<Stack />} />
           <Route path="/contacto" element={<Contacto />} />
-          <Route path="/propuesta" element={<Propuesta />} />
         </Routes>
       </main>
 

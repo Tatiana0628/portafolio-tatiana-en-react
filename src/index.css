@@ -165,3 +165,22 @@ a {
 .linea-tiempo li {
   margin-bottom: 15px;
 }
+
+/* Formulario de contacto */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+.formulario input,
+.formulario textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+}
