@@ -9,6 +9,36 @@ Portafolio personal de Lizeth Tatiana Moreno Rosero hecho con React y Vite. La i
 - Stack: tecnologías que conozco, herramientas de inteligencia artificial y línea de tiempo de mi experiencia.
 - Contacto: formulario con validaciones, mensaje de agradecimiento y testimonios.
 
+## Requerimientos de cada vista
+
+Inicio
+- Banner de presentación con foto, nombre y cargo.
+- Menú para ir a las demás vistas.
+- Biografía con 3 elementos: formación, experiencia y habilidades.
+- 3 redes sociales: GitHub, LinkedIn y WhatsApp.
+- 2 botones: Ver proyectos y Contáctame.
+- Footer con un resumen de mis datos.
+
+Proyectos
+- Tarjetas con 5 datos: nombre, categoría, empresa, cargo y año.
+- Carga de los 10 primeros y paginación de 10 por página.
+- Botón Ver detalle que abre un panel lateral con 8 datos.
+- Filtro por categoría (selector) y por nombre (texto).
+- Botones Filtrar y Limpiar.
+
+Stack
+- 4 tecnologías con imagen: HTML, CSS, JavaScript y React.
+- 2 herramientas de inteligencia artificial: Claude y Gemini.
+- Línea de tiempo con 3 experiencias laborales.
+
+Contacto
+- Formulario con nombre, apellidos, correo, teléfono y descripción.
+- Nombre y apellidos solo letras, máximo 20 caracteres.
+- Correo válido y teléfono solo números.
+- Todos los campos obligatorios.
+- Mensaje de agradecimiento al enviar.
+- 5 testimonios.
+
 ## Partes del proyecto
 
 - data: mis datos, labores, tecnologías y testimonios.
