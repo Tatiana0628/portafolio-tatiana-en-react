@@ -154,3 +154,14 @@ a {
   padding: 20px;
   box-shadow: -3px 0 10px rgba(0, 0, 0, 0.2);
 }
+
+/* Línea de tiempo */
+.linea-tiempo {
+  list-style: none;
+  border-left: 3px solid #7c3aed;
+  padding-left: 20px;
+}
+
+.linea-tiempo li {
+  margin-bottom: 15px;
+}
